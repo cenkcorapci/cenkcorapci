@@ -5,7 +5,7 @@ I build products that is centred around data and ai and I'm happiest when I don'
 
 Staff Data Engineer & Machine Learning Engineer based in the Netherlands, currently working at [Sytac](https://sytac.io/) and conducting independent ML research at [Cimri](https://github.com/cimri).
 
-Previously at [Air France–KLM](https://www.airfranceklm.com/en), [Adyen](https://github.com/Adyen), [Adevinta](https://github.com/adevinta), [Cimri](https://github.com/cimri), and [OBSS](https://github.com/obss).
+Previously at [ABN Amro Bank](https://www.abnamro.nl/) [Air France–KLM](https://www.airfranceklm.com/en), [Adyen](https://github.com/Adyen), [Adevinta](https://github.com/adevinta), [Cimri](https://github.com/cimri), and [OBSS](https://github.com/obss).
 
 **What I work on:**
 
