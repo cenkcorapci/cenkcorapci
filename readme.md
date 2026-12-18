@@ -1,5 +1,5 @@
 **tl;dr;**
-I build products that is centred around data and ai and I'm happiest when I don't build anything and still solve someones problem.
+I build products that is centred around data and ai and occasionally I don't build anything and still solve some problems.
 
 **More business oriented version;**
 
